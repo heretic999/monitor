@@ -2257,6 +2257,30 @@
       "quiet_days_in_window": 3,
       "came_from_quiet": false,
       "calm_days_now": 0
+    },
+    {
+      "run": "2026-12-04T01:59:47+00:00",
+      "state": "ERUPTION",
+      "reason": "menahan ERUPTION (baru 0/30 hari tenang)",
+      "last_date": "2026-12-03",
+      "data_age_days": 1,
+      "so2_last_date": "2026-09-07",
+      "so2_age_days": 88,
+      "frp_daily": 3.31,
+      "frp_roll7": 6.78,
+      "frp_roll30": 4.31,
+      "hotspots_daily": 1,
+      "ti4_max": 309.4,
+      "so2_max": 4.24,
+      "so2_roll30": 0.0,
+      "so2_15_max": 0.23,
+      "so2_slope_du_month": 0.0,
+      "so2_slope_p": 1.0,
+      "frp_slope": 0.226,
+      "frp_slope_p": 0.0234,
+      "quiet_days_in_window": 3,
+      "came_from_quiet": false,
+      "calm_days_now": 0
     }
   ]
 }
